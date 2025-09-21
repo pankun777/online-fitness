@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>オンラインパーソナルトレーニング</title>
+  <style>
+    :root {
+      --main-color: #00BFA6;
+      --bg-color: #ffffff;
+      --text-color: #333333;
+      --secondary-color: #0077FF;
+    }
+    body {
+      font-family: 'Helvetica Neue', sans-serif;
+      margin: 0;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(to right, var(--secondary-color), var(--main-color));
+      color: white;
+      text-align: center;
+      padding: 5rem 1rem 6rem;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin: 0 0 1rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+    .cta-btn {
+      background: #fff;
+      color: var(--secondary-color);
+      padding: 1rem 2rem;
+      border-radius: 50px;
+      font-weight: bold;
+      text-decoration: none;
+      font-size: 1.1rem;
+      transition: 0.3s;
+      display: inline-block;
+    }
+    .cta-btn:hover {
+      background: var(--main-color);
+      color: #fff;
+    }
+    section {
+      padding: 4rem 1.5rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      font-size: 2rem;
+      color: var(--secondary-color);
+    }
+    .plans {
+      display: grid;
+      gap: 2rem;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+    .plan {
+      border: 2px solid var(--main-color);
+      border-radius: 12px;
+      padding: 2rem;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .plan:hover {
+      transform: scale(1.05);
+    }
+    .plan h3 {
+      margin-top: 0;
+      color: var(--secondary-color);
+    }
+    footer {
+      text-align: center;
+      padding: 3rem 1rem;
+      background: #fafafa;
+      color: #555;
+    }
+    footer p {
+      margin: 0.5rem 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>オンラインパーソナルトレーニング</h1>
+    <p>自宅からでも、確実に結果を出すサポートを。</p>
+    <a href="#plans" class="cta-btn">プランを見る</a>
+  </header>
+
+  <section id="plans">
+    <h2>料金プラン</h2>
+    <div class="plans">
+      <div class="plan">
+        <h3>体験プラン</h3>
+        <p>1回 / 60分</p>
+        <p><strong>5,000円</strong></p>
+        <!-- Stripe Checkoutリンク貼り付け -->
+        <a href="https://buy.stripe.com/test_XXXX体験プラン" class="cta-btn">今すぐ申し込む</a>
+      </div>
+      <div class="plan">
+        <h3>週1回プラン</h3>
+        <p>月4回 / 各60分</p>
+        <p><strong>18,000円</strong></p>
+        <a href="https://buy.stripe.com/test_XXXX週1プラン" class="cta-btn">今すぐ申し込む</a>
+      </div>
+      <div class="plan">
+        <h3>集中プラン</h3>
+        <p>週2回 / 月8回</p>
+        <p><strong>32,000円</strong></p>
+        <a href="https://buy.stripe.com/test_XXXX集中プラン" class="cta-btn">今すぐ申し込む</a>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <h2>お問い合わせ</h2>
+    <p>公式LINE・メールで24時間受付中。</p>
+    <a href="mailto:info@example.com" class="cta-btn">メールで問い合わせる</a>
+    <p>&copy; 2025 オンラインパーソナルトレーニング</p>
+  </footer>
+</body>
+</html>
